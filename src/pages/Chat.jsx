@@ -1,5 +1,7 @@
 import React from 'react'
 import viteImage from '../assets/vite.svg'
+import Header from '../components/Header'
+import ChatContainer from '../components/ChatContainer'
 
 const Chat = () => {
   return (
@@ -40,8 +42,9 @@ const Chat = () => {
         </div>
       </nav>
       {/* chat area */}
-      <section className='w-107.75 h-full bg-[#161717]'>
-
+      <section className='w-107.75 h-full bg-[#161717] pl-2.5 pr-3 pt-1'>
+        <Header />
+        <ChatContainer />
       </section>
       {/* message area */}
       <section className='flex-1 h-full bg-[#161717]/50'>
